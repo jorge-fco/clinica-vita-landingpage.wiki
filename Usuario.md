@@ -1,4 +1,4 @@
-1. Nombre completo
+1. Nombre
 1. Apellidos
 1. Teléfono
 1. Email
@@ -9,3 +9,4 @@
 1. Estatura
 1. Peso
 1. Sexo
+1. Actividad física
