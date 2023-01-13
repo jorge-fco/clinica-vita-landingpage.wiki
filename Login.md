@@ -1,0 +1,3 @@
+- Email
+- Password
+- Crear una cuenta
