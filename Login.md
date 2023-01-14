@@ -4,3 +4,5 @@
 - Recordarme (Mantener sesión iniciada)
 - Iniciar sesión
 - Crear una cuenta
+- Validations
+- Error messages
