@@ -1,3 +1,5 @@
 - Email
 - Password
+- ¿Has olvidado tu contraseña?
+- Iniciar sesión
 - Crear una cuenta
