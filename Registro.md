@@ -4,4 +4,5 @@
 1. [ ] Campo requerido
 1. [ ] Mensajes
 1. [ ] Validaciones
+1. [ ] Format phone
 1. [ ] Input attr HTML
